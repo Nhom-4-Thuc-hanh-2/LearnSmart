@@ -1,0 +1,15 @@
+# LearnSmart - Nhom 4
+# Default code owners
+
+* @LinhNguyen126 @Maii71
+
+# Infrastructure and CI/CD
+/.github/ @LinhNguyen126 @Trang-247480201048
+/Dockerfile @LinhNguyen126 @Trang-247480201048
+/docker-compose.yml @LinhNguyen126 @Trang-247480201048
+
+# Project documentation
+/README.md @LinhNguyen126 @Maii71
+
+# Test files
+/tests/ @Maii71 @BaoNgoc3126
